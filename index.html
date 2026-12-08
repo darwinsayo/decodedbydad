@@ -187,7 +187,7 @@ footer.site .logo svg{width:2rem;height:2rem}
   .ask .b1{left:-6rem}.ask .b2{right:-6rem}
 }
 @media (max-width:640px){
-  .links a:not(.pill){display:none}
+  .links a:not(.pill):not(.keep){display:none}
   .topics{grid-template-columns:1fr}
   .topics li,.topics li:nth-child(4),.topics li:nth-child(5){grid-column:auto}
   .ep{grid-template-columns:auto 1fr;gap:.25rem 1rem}
@@ -222,6 +222,7 @@ footer.site .logo svg{width:2rem;height:2rem}
       <a href="#topics">Topics</a>
       <a href="#episodes">Episodes</a>
       <a href="#about">About</a>
+      <a class="keep" href="/blog/">Blog</a>
       <a class="pill" href="#ask">Ask Dad</a>
     </div>
   </div>
